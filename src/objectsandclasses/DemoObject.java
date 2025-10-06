@@ -1,4 +1,4 @@
-package ObjectsandClasses;
+package objectsandclasses;
 public class DemoObject
 {
     public static void main(String[] args)

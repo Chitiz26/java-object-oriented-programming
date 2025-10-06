@@ -1,4 +1,4 @@
-package ObjectsandClasses;
+package objectsandclasses;
 //Initialization of objects by using constructors
 public class Company3
 {

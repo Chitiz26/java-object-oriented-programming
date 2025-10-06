@@ -1,4 +1,4 @@
-package ObjectsandClasses;
+package objectsandclasses;
 //Initialization of objects by using reference variable
 public class Company2
 {

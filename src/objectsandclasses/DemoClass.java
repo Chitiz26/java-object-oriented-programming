@@ -1,4 +1,4 @@
-package ObjectsandClasses;
+package objectsandclasses;
 
 public class DemoClass
 {
